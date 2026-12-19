@@ -45,6 +45,10 @@ p, a {
   font-size: 25px;
 }
 
+p span {
+  white-space: nowrap;
+}
+
 a,
 a:link,
 a:visited,
