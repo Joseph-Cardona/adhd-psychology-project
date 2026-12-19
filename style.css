@@ -43,10 +43,21 @@ p, a {
   margin: 0;
   max-width: 40rem;
   font-size: 25px;
+  word-break: keep-all;
+  overflow-wrap: normal;
+  word-wrap: normal;
+  hyphens: none;
+  -webkit-hyphens: none;
+  -ms-hyphens: none;
+  white-space: normal;
 }
 
+p b,
+p strong,
 p span {
   white-space: nowrap;
+  display: inline-block;
+  word-break: keep-all;
 }
 
 a,
@@ -59,7 +70,7 @@ a:focus {
 }
 
 b, strong {
-  font-weight: 900;
+  font-weight: 850;
 }
 
 #moredown {
